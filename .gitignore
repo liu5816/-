@@ -1,0 +1,30 @@
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Datasets & large runtime checkpoints
+/data/
+/checkpoints/
+*.pt
+*.pth
+
+# OS & Office lock files
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Local course syllabus & temporary planning drafts (not part of repo)
+《智能信息处理》报告编写要求.docx
+《智能信息处理》课程报告评分细则.docx
+实施计划_供团队讨论.docx
+实施计划_供团队讨论.md
+团队分工与接口对齐规范.docx
+团队分工与接口对齐规范.md

@@ -1,0 +1,41 @@
+# Project Global Configuration (shared across all branches)
+seed: 42
+
+data:
+  root: "./data"
+  val_ratio: 0.1
+  batch_size: 128
+  num_workers: 0
+  mean: 0.2860
+  std: 0.3530
+  num_classes: 10
+
+training:
+  epochs: 15
+  lr: 0.0015
+  weight_decay: 0.0005
+  label_smoothing: 0.1
+  optimizer: "adamw"
+  scheduler: "cosine"
+  grad_clip_norm: 5.0
+
+model:
+  default_name: "ms_eca_resnet"
+  width_mult: 1.0
+  dropout: 0.2
+
+corruptions:
+  gaussian_sigmas: [0.05, 0.10, 0.15, 0.20, 0.30]
+  occlusion_ratios: [0.10, 0.20, 0.30, 0.40]
+  brightness_shifts: [-0.30, -0.15, 0.15, 0.30]
+
+calibration:
+  n_bins: 15
+  coverages: [1.0, 0.95, 0.90, 0.85, 0.80, 0.70]
+
+paths:
+  checkpoints_dir: "./checkpoints"
+  metrics_dir: "./results/metrics"
+  tables_dir: "./results/tables"
+  figures_dir: "./results/figures"
+  report_dir: "./report"
