@@ -1,0 +1,76 @@
+{
+  "run_id": "dd7fee2a0da79ed2cbbb8c48635df94c8cab41df5ad1256eda34186fdf7428de",
+  "reviewed_at": "2026-12-19T07:29:03.8723529+00:00",
+  "method": "rendered_png_visual_inspection",
+  "reviewer": "assistant",
+  "scope": "12 PNG figures; SVG files checked structurally, not visually inspected",
+  "checks": [
+    "Chinese and Latin text readable",
+    "legends and labels not clipped or overlapping",
+    "axes and units consistent with plotted measurements",
+    "ablation values labeled",
+    "sensitivity ticks match experimental settings"
+  ],
+  "figures": [
+    {
+      "file": "fig3_1_architecture.png",
+      "sha256": "dae8056ac3f875a8defb1df3746c2612bb5b35d94d6609ed5c935c377535dc1f",
+      "status": "passed"
+    },
+    {
+      "file": "fig4_1_eca_and_ms_mechanism.png",
+      "sha256": "93605cd7b2d0059682802f18b1a4346de610117852daea7ea3b218cb40a20d21",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_1_dataset_samples.png",
+      "sha256": "84b169716d7e0ca00dd152b7ff41635d65376ab26fb8e0a44c429fbbecc19190",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_2_training_curves.png",
+      "sha256": "d7395b027879720bc654254695ab6b7e452c319f958c59d69e9f350edaa56d0e",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_3_model_comparison_pareto.png",
+      "sha256": "95338e8ea1e22d354e29320e462b6e1d79872c9e752ced9219cf5be1be6784ce",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_4_confusion_matrix.png",
+      "sha256": "4daba09e352a0536b1e9f3747e1d538670ed375e750fa2bfb696a51a9615981d",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_5_ablation_study.png",
+      "sha256": "fb74880a7206dae43fcb4f729e8609361f1e8e7306cfd66e49a33c5f447354db",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_6_tsne_representations.png",
+      "sha256": "910a0b80083e3c5ebfe071a0e447dc28da7c45b734f77913c7ea4d3930217ed6",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_7_gradcam_and_errors.png",
+      "sha256": "9dd6f2fa5e239ace559bb443b3470474a2da879dd469a6a7a90ebe448d415dec",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_8_robustness_curves.png",
+      "sha256": "9b0669c347206e0f400a1b865f124a32d27af1e9608a9faf1f13db0ae843d19a",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_9_calibration_selective.png",
+      "sha256": "8a2454d049172f3d8ce04cf714e78caef57f1e03475ebbaa962316b4854612bc",
+      "status": "passed"
+    },
+    {
+      "file": "fig5_10_hyperparam_sensitivity.png",
+      "sha256": "18c2608f13413f6481c5b3defc68635697847e1517c833bc95a61b8196568460",
+      "status": "passed"
+    }
+  ]
+}

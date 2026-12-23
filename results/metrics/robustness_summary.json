@@ -1,0 +1,709 @@
+{
+  "schema_version": 1,
+  "run_id": "dd7fee2a0da79ed2cbbb8c48635df94c8cab41df5ad1256eda34186fdf7428de",
+  "mode": "full",
+  "data": [
+    {
+      "model": "mlp",
+      "corruption": "gaussian_noise",
+      "severity": 0.05,
+      "accuracy": 0.8726,
+      "macro_f1": 0.871927467902274,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "gaussian_noise",
+      "severity": 0.1,
+      "accuracy": 0.8647,
+      "macro_f1": 0.8641764306400784,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "gaussian_noise",
+      "severity": 0.15,
+      "accuracy": 0.8502,
+      "macro_f1": 0.84980517324673,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "gaussian_noise",
+      "severity": 0.2,
+      "accuracy": 0.8267,
+      "macro_f1": 0.8262168208928712,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "gaussian_noise",
+      "severity": 0.3,
+      "accuracy": 0.7049,
+      "macro_f1": 0.7101201969532329,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "occlusion",
+      "severity": 0.1,
+      "accuracy": 0.7509,
+      "macro_f1": 0.7441771380718152,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "occlusion",
+      "severity": 0.2,
+      "accuracy": 0.617,
+      "macro_f1": 0.6075479166826547,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "occlusion",
+      "severity": 0.3,
+      "accuracy": 0.5329,
+      "macro_f1": 0.5224317774439668,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "occlusion",
+      "severity": 0.4,
+      "accuracy": 0.4295,
+      "macro_f1": 0.4111866685067758,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "brightness_contrast",
+      "severity": -0.3,
+      "accuracy": 0.7815,
+      "macro_f1": 0.7792639542786667,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "brightness_contrast",
+      "severity": -0.15,
+      "accuracy": 0.8527,
+      "macro_f1": 0.8522573986177923,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "brightness_contrast",
+      "severity": 0.15,
+      "accuracy": 0.5047,
+      "macro_f1": 0.5064002616653818,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "mlp",
+      "corruption": "brightness_contrast",
+      "severity": 0.3,
+      "accuracy": 0.1248,
+      "macro_f1": 0.05871673588781103,
+      "clean_accuracy": 0.8727,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "gaussian_noise",
+      "severity": 0.05,
+      "accuracy": 0.8876,
+      "macro_f1": 0.8890469304385835,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "gaussian_noise",
+      "severity": 0.1,
+      "accuracy": 0.836,
+      "macro_f1": 0.8351959909543499,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "gaussian_noise",
+      "severity": 0.15,
+      "accuracy": 0.7905,
+      "macro_f1": 0.7833726344978709,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "gaussian_noise",
+      "severity": 0.2,
+      "accuracy": 0.7509,
+      "macro_f1": 0.7392036605840486,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "gaussian_noise",
+      "severity": 0.3,
+      "accuracy": 0.6276,
+      "macro_f1": 0.6153982461926453,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "occlusion",
+      "severity": 0.1,
+      "accuracy": 0.7887,
+      "macro_f1": 0.7825613776052268,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "occlusion",
+      "severity": 0.2,
+      "accuracy": 0.6128,
+      "macro_f1": 0.5935749321252862,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "occlusion",
+      "severity": 0.3,
+      "accuracy": 0.5037,
+      "macro_f1": 0.4718511184121752,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "occlusion",
+      "severity": 0.4,
+      "accuracy": 0.3553,
+      "macro_f1": 0.31733824398853294,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "brightness_contrast",
+      "severity": -0.3,
+      "accuracy": 0.8066,
+      "macro_f1": 0.8032620440688001,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "brightness_contrast",
+      "severity": -0.15,
+      "accuracy": 0.8842,
+      "macro_f1": 0.8833270795644639,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "brightness_contrast",
+      "severity": 0.15,
+      "accuracy": 0.563,
+      "macro_f1": 0.5155502705842798,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "lenet5",
+      "corruption": "brightness_contrast",
+      "severity": 0.3,
+      "accuracy": 0.3329,
+      "macro_f1": 0.2680112604115259,
+      "clean_accuracy": 0.9039,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.05,
+      "accuracy": 0.8705,
+      "macro_f1": 0.871565990248172,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.1,
+      "accuracy": 0.684,
+      "macro_f1": 0.6898728128144507,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.15,
+      "accuracy": 0.4071,
+      "macro_f1": 0.38425587104041703,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.2,
+      "accuracy": 0.2422,
+      "macro_f1": 0.16999479659990463,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.3,
+      "accuracy": 0.1639,
+      "macro_f1": 0.07368658442257076,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "occlusion",
+      "severity": 0.1,
+      "accuracy": 0.8191,
+      "macro_f1": 0.8196708069193651,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "occlusion",
+      "severity": 0.2,
+      "accuracy": 0.5896,
+      "macro_f1": 0.5923370141524771,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "occlusion",
+      "severity": 0.3,
+      "accuracy": 0.4173,
+      "macro_f1": 0.4069570965362603,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "occlusion",
+      "severity": 0.4,
+      "accuracy": 0.2195,
+      "macro_f1": 0.15893126388337273,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "brightness_contrast",
+      "severity": -0.3,
+      "accuracy": 0.8348,
+      "macro_f1": 0.8315324301734826,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "brightness_contrast",
+      "severity": -0.15,
+      "accuracy": 0.909,
+      "macro_f1": 0.9080711298074302,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "brightness_contrast",
+      "severity": 0.15,
+      "accuracy": 0.3953,
+      "macro_f1": 0.34431243864602074,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "plain_cnn",
+      "corruption": "brightness_contrast",
+      "severity": 0.3,
+      "accuracy": 0.2736,
+      "macro_f1": 0.2106766888856098,
+      "clean_accuracy": 0.9336,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.05,
+      "accuracy": 0.8275,
+      "macro_f1": 0.8276032764019818,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.1,
+      "accuracy": 0.7208,
+      "macro_f1": 0.7198380240594832,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.15,
+      "accuracy": 0.5345,
+      "macro_f1": 0.549420557860605,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.2,
+      "accuracy": 0.3373,
+      "macro_f1": 0.3290096743491319,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "gaussian_noise",
+      "severity": 0.3,
+      "accuracy": 0.1906,
+      "macro_f1": 0.12807939768056698,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "occlusion",
+      "severity": 0.1,
+      "accuracy": 0.7655,
+      "macro_f1": 0.7639023516843437,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "occlusion",
+      "severity": 0.2,
+      "accuracy": 0.5121,
+      "macro_f1": 0.5171683367570059,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "occlusion",
+      "severity": 0.3,
+      "accuracy": 0.3569,
+      "macro_f1": 0.35496739719750203,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "occlusion",
+      "severity": 0.4,
+      "accuracy": 0.1878,
+      "macro_f1": 0.13887719336453413,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "brightness_contrast",
+      "severity": -0.3,
+      "accuracy": 0.7732,
+      "macro_f1": 0.7667513148383912,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "brightness_contrast",
+      "severity": -0.15,
+      "accuracy": 0.8709,
+      "macro_f1": 0.8694230981773978,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "brightness_contrast",
+      "severity": 0.15,
+      "accuracy": 0.2404,
+      "macro_f1": 0.13505878753010808,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "ds_cnn",
+      "corruption": "brightness_contrast",
+      "severity": 0.3,
+      "accuracy": 0.1965,
+      "macro_f1": 0.0938220983639628,
+      "clean_accuracy": 0.905,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "gaussian_noise",
+      "severity": 0.05,
+      "accuracy": 0.8733,
+      "macro_f1": 0.8735931049657072,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "gaussian_noise",
+      "severity": 0.1,
+      "accuracy": 0.6399,
+      "macro_f1": 0.6420109057992824,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "gaussian_noise",
+      "severity": 0.15,
+      "accuracy": 0.3371,
+      "macro_f1": 0.3084694580789785,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "gaussian_noise",
+      "severity": 0.2,
+      "accuracy": 0.2058,
+      "macro_f1": 0.13024556993962258,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "gaussian_noise",
+      "severity": 0.3,
+      "accuracy": 0.1455,
+      "macro_f1": 0.06440292687148133,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "occlusion",
+      "severity": 0.1,
+      "accuracy": 0.8115,
+      "macro_f1": 0.8113508427656504,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "occlusion",
+      "severity": 0.2,
+      "accuracy": 0.5948,
+      "macro_f1": 0.5854085572923134,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "occlusion",
+      "severity": 0.3,
+      "accuracy": 0.4223,
+      "macro_f1": 0.39623860265361954,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "occlusion",
+      "severity": 0.4,
+      "accuracy": 0.2162,
+      "macro_f1": 0.14646465149643303,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "brightness_contrast",
+      "severity": -0.3,
+      "accuracy": 0.833,
+      "macro_f1": 0.8305119229551975,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "brightness_contrast",
+      "severity": -0.15,
+      "accuracy": 0.9125,
+      "macro_f1": 0.911713413305202,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "brightness_contrast",
+      "severity": 0.15,
+      "accuracy": 0.3824,
+      "macro_f1": 0.33071007915956285,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "resnet_light",
+      "corruption": "brightness_contrast",
+      "severity": 0.3,
+      "accuracy": 0.2861,
+      "macro_f1": 0.211867250393792,
+      "clean_accuracy": 0.9359,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "gaussian_noise",
+      "severity": 0.05,
+      "accuracy": 0.8801,
+      "macro_f1": 0.8809910592516736,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "gaussian_noise",
+      "severity": 0.1,
+      "accuracy": 0.7827,
+      "macro_f1": 0.7795012100666467,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "gaussian_noise",
+      "severity": 0.15,
+      "accuracy": 0.6454,
+      "macro_f1": 0.629335184262348,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "gaussian_noise",
+      "severity": 0.2,
+      "accuracy": 0.5019,
+      "macro_f1": 0.4716933792918073,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "gaussian_noise",
+      "severity": 0.3,
+      "accuracy": 0.2806,
+      "macro_f1": 0.2325006658395242,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "occlusion",
+      "severity": 0.1,
+      "accuracy": 0.7691,
+      "macro_f1": 0.7663952867852991,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "occlusion",
+      "severity": 0.2,
+      "accuracy": 0.5244,
+      "macro_f1": 0.515959687002595,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "occlusion",
+      "severity": 0.3,
+      "accuracy": 0.371,
+      "macro_f1": 0.35027329673548446,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "occlusion",
+      "severity": 0.4,
+      "accuracy": 0.1945,
+      "macro_f1": 0.12396565319519463,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "brightness_contrast",
+      "severity": -0.3,
+      "accuracy": 0.7964,
+      "macro_f1": 0.7925746634100873,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "brightness_contrast",
+      "severity": -0.15,
+      "accuracy": 0.8891,
+      "macro_f1": 0.8877886177236618,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "brightness_contrast",
+      "severity": 0.15,
+      "accuracy": 0.3075,
+      "macro_f1": 0.23383682631844277,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    },
+    {
+      "model": "ms_eca_resnet",
+      "corruption": "brightness_contrast",
+      "severity": 0.3,
+      "accuracy": 0.1973,
+      "macro_f1": 0.10469247881150505,
+      "clean_accuracy": 0.9196,
+      "samples": 10000
+    }
+  ]
+}

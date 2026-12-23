@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="784.8pt" height="244.8pt" viewBox="0 0 784.8 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-19T15:26:45.214082</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 784.8 244.8 
+L 784.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 18.756 118.7136 
+L 126.612 118.7136 
+Q 129.6936 118.7136 129.6936 117.792 
+L 129.6936 62.496 
+Q 129.6936 61.5744 126.612 61.5744 
+L 18.756 61.5744 
+Q 15.6744 61.5744 15.6744 62.496 
+L 15.6744 117.792 
+Q 15.6744 118.7136 18.756 118.7136 
+z
+" clip-path="url(#pd2e76b88a8)" style="fill: #edf3f7; stroke: #315775; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 145.872 118.7136 
+L 253.728 118.7136 
+Q 256.8096 118.7136 256.8096 117.792 
+L 256.8096 62.496 
+Q 256.8096 61.5744 253.728 61.5744 
+L 145.872 61.5744 
+Q 142.7904 61.5744 142.7904 62.496 
+L 142.7904 117.792 
+Q 142.7904 118.7136 145.872 118.7136 
+z
+" clip-path="url(#pd2e76b88a8)" style="fill: #edf3f7; stroke: #315775; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 272.988 118.7136 
+L 380.844 118.7136 
+Q 383.9256 118.7136 383.9256 117.792 
+L 383.9256 62.496 
+Q 383.9256 61.5744 380.844 61.5744 
+L 272.988 61.5744 
+Q 269.9064 61.5744 269.9064 62.496 
+L 269.9064 117.792 
+Q 269.9064 118.7136 272.988 118.7136 
+z
+" clip-path="url(#pd2e76b88a8)" style="fill: #edf3f7; stroke: #315775; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 400.104 118.7136 
+L 507.96 118.7136 
+Q 511.0416 118.7136 511.0416 117.792 
+L 511.0416 62.496 
+Q 511.0416 61.5744 507.96 61.5744 
+L 400.104 61.5744 
+Q 397.0224 61.5744 397.0224 62.496 
+L 397.0224 117.792 
+Q 397.0224 118.7136 400.104 118.7136 
+z
+" clip-path="url(#pd2e76b88a8)" style="fill: #edf3f7; stroke: #315775; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 527.22 118.7136 
+L 635.076 118.7136 
+Q 638.1576 118.7136 638.1576 117.792 
+L 638.1576 62.496 
+Q 638.1576 61.5744 635.076 61.5744 
+L 527.22 61.5744 
+Q 524.1384 61.5744 524.1384 62.496 
+L 524.1384 117.792 
+Q 524.1384 118.7136 527.22 118.7136 
+z
+" clip-path="url(#pd2e76b88a8)" style="fill: #edf3f7; stroke: #315775; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 654.336 118.7136 
+L 762.192 118.7136 
+Q 765.2736 118.7136 765.2736 117.792 
+L 765.2736 62.496 
+Q 765.2736 61.5744 762.192 61.5744 
+L 654.336 61.5744 
+Q 651.2544 61.5744 651.2544 62.496 
+L 651.2544 117.792 
+Q 651.2544 118.7136 654.336 118.7136 
+z
+" clip-path="url(#pd2e76b88a8)" style="fill: #edf3f7; stroke: #315775; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(58.169714 86.873325)">输入</text>
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(46.356446 102.245144)">1×28×28</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 128.610413 90.144 
+Q 136.240321 90.144 142.752195 90.144 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+    <path d="M 136.946481 87.241143 
+L 142.752195 90.144 
+L 136.946481 93.046857 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(184.882036 85.916289)">Stem</text>
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(175.54867 101.302849)">3×3 / 32</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 255.726413 90.144 
+Q 263.356321 90.144 269.868195 90.144 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+    <path d="M 264.062481 87.241143 
+L 269.868195 90.144 
+L 264.062481 93.046857 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(305.349812 85.92366)">Stage 1</text>
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(296.959875 101.295479)">64×14×14</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 382.842413 90.144 
+Q 390.472321 90.144 396.984195 90.144 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+    <path d="M 391.178481 87.241143 
+L 396.984195 90.144 
+L 391.178481 93.046857 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(432.465812 85.92366)">Stage 2</text>
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(427.704446 101.295479)">128×7×7</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 509.958413 90.144 
+Q 517.588321 90.144 524.100195 90.144 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+    <path d="M 518.294481 87.241143 
+L 524.100195 90.144 
+L 518.294481 93.046857 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(559.581813 85.92366)">Stage 3</text>
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(554.820446 101.295479)">128×7×7</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 637.074413 90.144 
+Q 644.704321 90.144 651.216195 90.144 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+    <path d="M 645.410481 87.241143 
+L 651.216195 90.144 
+L 645.410481 93.046857 
+" style="fill: none; stroke: #315775; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(662.106304 85.916289)">GAP + Dropout</text>
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'" transform="translate(671.184536 101.302849)">Linear → 10</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'; text-anchor: middle" x="392.4" y="173.088" transform="rotate(-0 392.4 173.088)">各 Stage：MS-DW → PW → MS-DW → PW → ECA → 残差相加 → SiLU</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 14.514286px; font-family: 'Times New Roman', 'SimSun', 'DejaVu Sans'; text-anchor: middle" x="392.4" y="214.56" transform="rotate(-0 392.4 214.56)">默认宽度 α=1；温度 T 仅在验证集拟合；测试概率 softmax(logits / T)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd2e76b88a8">
+   <rect x="7.2" y="7.2" width="770.4" height="230.4"/>
+  </clipPath>
+ </defs>
+</svg>

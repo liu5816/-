@@ -1,0 +1,164 @@
+{
+  "run_id": "dd7fee2a0da79ed2cbbb8c48635df94c8cab41df5ad1256eda34186fdf7428de",
+  "mode": "full",
+  "chinese_font": "SimSun",
+  "source_sha256": "68ebe3cc6fed567e1b3bd19c1da8f99820f2f0dab1e4e9dc3b6844fa7e6d976f",
+  "figures": [
+    {
+      "file": "fig3_1_architecture.png",
+      "caption": "图3.1 MS-ECA-ResNet 总体结构",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        3270,
+        1020
+      ],
+      "sha256": "dae8056ac3f875a8defb1df3746c2612bb5b35d94d6609ed5c935c377535dc1f"
+    },
+    {
+      "file": "fig4_1_eca_and_ms_mechanism.png",
+      "caption": "图4.1 多尺度提取与 ECA 通道权重",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        3252,
+        1172
+      ],
+      "sha256": "93605cd7b2d0059682802f18b1a4346de610117852daea7ea3b218cb40a20d21"
+    },
+    {
+      "file": "fig5_1_dataset_samples.png",
+      "caption": "图5.1 十类服饰及退化样本",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        3570,
+        1592
+      ],
+      "sha256": "84b169716d7e0ca00dd152b7ff41635d65376ab26fb8e0a44c429fbbecc19190"
+    },
+    {
+      "file": "fig5_2_training_curves.png",
+      "caption": "图5.2 训练损失与验证准确率",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        2971,
+        1494
+      ],
+      "sha256": "d7395b027879720bc654254695ab6b7e452c319f958c59d69e9f350edaa56d0e"
+    },
+    {
+      "file": "fig5_3_model_comparison_pareto.png",
+      "caption": "图5.3 准确率与模型成本",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        3271,
+        1669
+      ],
+      "sha256": "95338e8ea1e22d354e29320e462b6e1d79872c9e752ced9219cf5be1be6784ce"
+    },
+    {
+      "file": "fig5_4_confusion_matrix.png",
+      "caption": "图5.4 核心模型测试集混淆矩阵",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        2026,
+        1758
+      ],
+      "sha256": "4daba09e352a0536b1e9f3747e1d538670ed375e750fa2bfb696a51a9615981d"
+    },
+    {
+      "file": "fig5_5_ablation_study.png",
+      "caption": "图5.5 模块消融结果",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        3271,
+        1410
+      ],
+      "sha256": "fb74880a7206dae43fcb4f729e8609361f1e8e7306cfd66e49a33c5f447354db"
+    },
+    {
+      "file": "fig5_6_tsne_representations.png",
+      "caption": "图5.6 配对样本的表征投影",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        3570,
+        1196
+      ],
+      "sha256": "910a0b80083e3c5ebfe071a0e447dc28da7c45b734f77913c7ea4d3930217ed6"
+    },
+    {
+      "file": "fig5_7_gradcam_and_errors.png",
+      "caption": "图5.7 预测类别的 Grad-CAM",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        3210,
+        1180
+      ],
+      "sha256": "9dd6f2fa5e239ace559bb443b3470474a2da879dd469a6a7a90ebe448d415dec"
+    },
+    {
+      "file": "fig5_8_robustness_curves.png",
+      "caption": "图5.8 三类退化下的准确率",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        3570,
+        1554
+      ],
+      "sha256": "9b0669c347206e0f400a1b865f124a32d27af1e9608a9faf1f13db0ae843d19a"
+    },
+    {
+      "file": "fig5_9_calibration_selective.png",
+      "caption": "图5.9 温度缩放与选择性预测",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        2971,
+        1644
+      ],
+      "sha256": "8a2454d049172f3d8ce04cf714e78caef57f1e03475ebbaa962316b4854612bc"
+    },
+    {
+      "file": "fig5_10_hyperparam_sensitivity.png",
+      "caption": "图5.10 标签平滑与宽度倍率敏感性",
+      "dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pixels": [
+        2972,
+        1169
+      ],
+      "sha256": "18c2608f13413f6481c5b3defc68635697847e1517c833bc95a61b8196568460"
+    }
+  ]
+}

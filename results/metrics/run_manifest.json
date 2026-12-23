@@ -1,0 +1,217 @@
+{
+  "mode": "full",
+  "config": {
+    "seed": 42,
+    "data": {
+      "root": "E:\\D盘迁移\\branch3-experiments-report\\data",
+      "val_ratio": 0.1,
+      "batch_size": 128,
+      "num_workers": 0,
+      "mean": 0.286,
+      "std": 0.353,
+      "num_classes": 10
+    },
+    "training": {
+      "epochs": 15,
+      "lr": 0.0015,
+      "weight_decay": 0.0005,
+      "label_smoothing": 0.1,
+      "optimizer": "adamw",
+      "scheduler": "cosine",
+      "grad_clip_norm": 5.0
+    },
+    "model": {
+      "default_name": "ms_eca_resnet",
+      "width_mult": 1.0,
+      "dropout": 0.2
+    },
+    "corruptions": {
+      "gaussian_sigmas": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.3
+      ],
+      "occlusion_ratios": [
+        0.1,
+        0.2,
+        0.3,
+        0.4
+      ],
+      "brightness_shifts": [
+        -0.3,
+        -0.15,
+        0.15,
+        0.3
+      ]
+    },
+    "calibration": {
+      "n_bins": 15,
+      "coverages": [
+        1.0,
+        0.95,
+        0.9,
+        0.85,
+        0.8,
+        0.7
+      ]
+    },
+    "paths": {
+      "checkpoints_dir": "./checkpoints",
+      "metrics_dir": "./results/metrics",
+      "tables_dir": "./results/tables",
+      "figures_dir": "./results/figures",
+      "report_dir": "./report"
+    },
+    "experiments": {
+      "device": "cuda",
+      "threads": 4,
+      "profile_runs": 30,
+      "profile_warmup": 5,
+      "embedding_samples": 2000,
+      "cam_samples_per_outcome": 3,
+      "label_smoothing_values": [
+        0.0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "width_mult_values": [
+        0.5,
+        0.75,
+        1.0,
+        1.25
+      ],
+      "target_accuracies": [
+        0.9,
+        0.95,
+        0.98
+      ],
+      "smoke": {
+        "epochs": 1,
+        "train_samples": 1000,
+        "val_samples": 200,
+        "test_samples": 200,
+        "embedding_samples": 200,
+        "profile_runs": 3,
+        "profile_warmup": 1
+      }
+    }
+  },
+  "sources": {
+    "src\\__init__.py": "9a181e52c3b7d6f39f804f8db84d97b51401eacc61af3fdf7ca3632b7daffe08",
+    "src\\analysis\\__init__.py": "9bbdb1ed8fb941dae6970b14e8b3d7953938733a32e324d61c9d6e10cf895d58",
+    "src\\analysis\\interpretability.py": "ceff0ce6ad0fced873445175cb05896a603dd75afc8dfd5fd898e9d8dc07bd97",
+    "src\\data\\__init__.py": "1a520a639f84baf6eddea9a3faa8408c20cae1e8a63dedc224c1e314275f4f3b",
+    "src\\data\\corruptions.py": "9036cccccfc24e1223b6497074a1b029b007202d744f06567f8416b61203805a",
+    "src\\data\\dataset.py": "a5056b570207bfdfef9e25cb2c076b8796dda40d9a89d801879c004aea01a326",
+    "src\\engine\\__init__.py": "20a1889974dc784d7914a17a63a650e91c3d01f1586b3788cdd18067be710c2b",
+    "src\\engine\\calibration.py": "9825c4615065274d049268137177c6ba27c97e197222b664dc21c62d30994c61",
+    "src\\engine\\trainer.py": "03900e7ca79f6b98714fd3d4a0a292551e258fd283a533a3715efd2106f00b7a",
+    "src\\models\\__init__.py": "0e7fd681ebf7dd4f50217e87349c2bf132d229e7ba2981d7290944c1ffa85769",
+    "src\\models\\baselines.py": "f2cdef776d07fe1775496484f0d43cb194d115eefd55ec0b7019292ab68dc39f",
+    "src\\models\\ms_eca_resnet.py": "9604c269e0c9cf720c34c6c79deb45ff1a6267bf2f9a433d280677f79a9b2b43",
+    "src\\utils\\__init__.py": "e4fd34d44ed905a0dd09a62d7f4d4d60f0097fa39b986f42965e25ae3d807ab8",
+    "src\\utils\\complexity.py": "2460c686d26e9acafe31701e62142ffdae328300a460db3a2bf48e667fc1ff3a",
+    "src\\utils\\config.py": "cee21d2a84a8a2cc66b81a81d5b5ebf672911fcf1f6e1d9e71dc6dc5c92965cf",
+    "src\\utils\\metrics.py": "251ca3b0ac1f1c6b58af6d9c39185102ca6a90a289272cef96e4539da626bfc8",
+    "src\\utils\\seed.py": "de8f6bdc4b45dd2ddf7075a274e343c5052c0a76fd49105155f9fad5fd58d3e3",
+    "scripts\\run_all_experiments.py": "682f468cb7fb133bf7da91b9e7751fed04f38338ae92c32da9482b278f72668a",
+    "scripts\\experiment_io.py": "ed97d5391a64fae975668aa5878a411a42d8a22faae44449bfdd8d634fc3ae91"
+  },
+  "environment": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "cuda_runtime": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "logical_cpus": 24,
+    "packages": {
+      "torch": "2.10.0+cu128",
+      "torchvision": "0.25.0+cu128",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "matplotlib": "3.11.2",
+      "PyYAML": "6.0.5",
+      "python-docx": "1.2.0"
+    },
+    "git_commit": "31eac2817b3447c71f88fd7557c28b41e2654d4e"
+  },
+  "schema_version": 1,
+  "run_id": "dd7fee2a0da79ed2cbbb8c48635df94c8cab41df5ad1256eda34186fdf7428de",
+  "status": "completed",
+  "started_at": "2026-12-18T06:44:41.038271+00:00",
+  "dataset": "Fashion-MNIST",
+  "purpose": "full_experiment",
+  "profiling": {
+    "device": "cpu",
+    "threads": 4,
+    "batch_size": 64,
+    "runs": 30,
+    "warmup": 5,
+    "macs_scope": "Conv1d, Conv2d and Linear; excludes normalization, activation and pooling"
+  },
+  "execution_sessions": [
+    {
+      "session_id": 1,
+      "started_at": "2026-12-19T01:26:16.661702+00:00",
+      "environment": {
+        "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+        "cuda_runtime": "12.8",
+        "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "logical_cpus": 24,
+        "packages": {
+          "torch": "2.10.0+cu128",
+          "torchvision": "0.25.0+cu128",
+          "numpy": "2.5.5",
+          "scipy": "1.18.1",
+          "scikit-learn": "1.10.0",
+          "matplotlib": "3.11.2",
+          "PyYAML": "6.0.5",
+          "python-docx": "1.2.0"
+        },
+        "git_commit": "31eac2817b3447c71f88fd7557c28b41e2654d4e"
+      },
+      "sources": {
+        "src\\__init__.py": "9a181e52c3b7d6f39f804f8db84d97b51401eacc61af3fdf7ca3632b7daffe08",
+        "src\\analysis\\__init__.py": "9bbdb1ed8fb941dae6970b14e8b3d7953938733a32e324d61c9d6e10cf895d58",
+        "src\\analysis\\interpretability.py": "ceff0ce6ad0fced873445175cb05896a603dd75afc8dfd5fd898e9d8dc07bd97",
+        "src\\data\\__init__.py": "1a520a639f84baf6eddea9a3faa8408c20cae1e8a63dedc224c1e314275f4f3b",
+        "src\\data\\corruptions.py": "9036cccccfc24e1223b6497074a1b029b007202d744f06567f8416b61203805a",
+        "src\\data\\dataset.py": "a5056b570207bfdfef9e25cb2c076b8796dda40d9a89d801879c004aea01a326",
+        "src\\engine\\__init__.py": "20a1889974dc784d7914a17a63a650e91c3d01f1586b3788cdd18067be710c2b",
+        "src\\engine\\calibration.py": "9825c4615065274d049268137177c6ba27c97e197222b664dc21c62d30994c61",
+        "src\\engine\\trainer.py": "03900e7ca79f6b98714fd3d4a0a292551e258fd283a533a3715efd2106f00b7a",
+        "src\\models\\__init__.py": "0e7fd681ebf7dd4f50217e87349c2bf132d229e7ba2981d7290944c1ffa85769",
+        "src\\models\\baselines.py": "f2cdef776d07fe1775496484f0d43cb194d115eefd55ec0b7019292ab68dc39f",
+        "src\\models\\ms_eca_resnet.py": "9604c269e0c9cf720c34c6c79deb45ff1a6267bf2f9a433d280677f79a9b2b43",
+        "src\\utils\\__init__.py": "e4fd34d44ed905a0dd09a62d7f4d4d60f0097fa39b986f42965e25ae3d807ab8",
+        "src\\utils\\complexity.py": "2460c686d26e9acafe31701e62142ffdae328300a460db3a2bf48e667fc1ff3a",
+        "src\\utils\\config.py": "cee21d2a84a8a2cc66b81a81d5b5ebf672911fcf1f6e1d9e71dc6dc5c92965cf",
+        "src\\utils\\metrics.py": "251ca3b0ac1f1c6b58af6d9c39185102ca6a90a289272cef96e4539da626bfc8",
+        "src\\utils\\seed.py": "de8f6bdc4b45dd2ddf7075a274e343c5052c0a76fd49105155f9fad5fd58d3e3",
+        "scripts\\run_all_experiments.py": "d85927ab71952e89f2576f9b57d3bc671a4f6ade4528d89c4617f7d77845adb1",
+        "scripts\\experiment_io.py": "ed97d5391a64fae975668aa5878a411a42d8a22faae44449bfdd8d634fc3ae91"
+      },
+      "compatibility": "Python patch transition; unchanged scientific packages, data/model/training code; runner metadata upgrade"
+    }
+  ],
+  "sample_counts": {
+    "train": 54000,
+    "val": 6000,
+    "test": 10000
+  },
+  "data_sha256": {
+    "t10k-images-idx3-ubyte": "5b4141f0afbad91edebe8549f8fcffe087ea10ca49f1dbef5c9a5cd8815ce37b",
+    "t10k-labels-idx1-ubyte": "0402a96d92fd2663957122ceb108a494c5af83dab82d92729df917d7dec38c34",
+    "train-images-idx3-ubyte": "c59f468a2f672dc815687fe0f83887768d799fd8a3f3276145d20f83aa44d888",
+    "train-labels-idx1-ubyte": "bad3541b69d912435c50bb6ba87bec294ff4f6a2e1246121d8633921760443d9"
+  },
+  "data_signature": "f58abc64846aaabfac8e7bab2cb1b8ae7457c91284a904bf2ed4f769b4c579ca",
+  "completed_at": "2026-12-19T01:43:08.707409+00:00",
+  "unique_training_runs": 16
+}
