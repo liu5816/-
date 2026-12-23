@@ -1,0 +1,19 @@
+# Full run on this workstation. CPU profiling remains identical across models.
+experiments:
+  device: cuda
+  threads: 4
+  profile_runs: 30
+  profile_warmup: 5
+  embedding_samples: 2000
+  cam_samples_per_outcome: 3
+  label_smoothing_values: [0.0, 0.05, 0.1, 0.2]
+  width_mult_values: [0.5, 0.75, 1.0, 1.25]
+  target_accuracies: [0.9, 0.95, 0.98]
+  smoke:
+    epochs: 1
+    train_samples: 1000
+    val_samples: 200
+    test_samples: 200
+    embedding_samples: 200
+    profile_runs: 3
+    profile_warmup: 1
