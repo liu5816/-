@@ -4,7 +4,7 @@
 
 ## 开发位置
 
-开发副本：E:/D盘迁移/branch3-experiments-report；分支：feat/member3-experiments-report。基于成员1分支整合成员2分支，成员1、2的src源码未修改。原项目E:/智能信息处理报告/Project/-未改动，未向远程推送。
+开发副本：E:/D盘迁移/branch3-experiments-report；分支：feat/member3-experiments-report。基于成员1分支整合成员2分支，成员1、2的src源码未修改。原项目E:/智能信息处理报告/Project/-未改动。本轮实验代码、结果与图表已提交至该分支并推送远程，报告相关文件不在本轮提交范围。
 
 ## 完整实验
 
